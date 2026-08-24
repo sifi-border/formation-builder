@@ -1,0 +1,101 @@
+.pitch {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(180deg, #2e8b3d 0%, #3aa34a 50%, #2e8b3d 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  user-select: none;
+}
+
+.stripes {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05) 0,
+    rgba(255, 255, 255, 0.05) 10%,
+    transparent 10%,
+    transparent 20%
+  );
+  pointer-events: none;
+}
+
+.line {
+  position: absolute;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  pointer-events: none;
+}
+
+.boundary {
+  composes: line;
+  left: 2%;
+  top: 1%;
+  width: 96%;
+  height: 98%;
+  border-radius: 4px;
+}
+
+.halfwayLine {
+  composes: line;
+  left: 2%;
+  top: 50%;
+  width: 96%;
+  height: 0;
+  border-bottom-width: 0;
+}
+
+.penaltyBoxTop {
+  composes: line;
+  left: 20%;
+  top: 1%;
+  width: 60%;
+  height: 16%;
+}
+
+.sixYardTop {
+  composes: line;
+  left: 38%;
+  top: 1%;
+  width: 24%;
+  height: 5%;
+}
+
+.penaltyBoxBottom {
+  composes: line;
+  left: 20%;
+  top: 83%;
+  width: 60%;
+  height: 16%;
+}
+
+.sixYardBottom {
+  composes: line;
+  left: 38%;
+  top: 94%;
+  width: 24%;
+  height: 5%;
+}
+
+.centerCircle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 24%;
+  aspect-ratio: 1;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.spot {
+  position: absolute;
+  width: 1.6%;
+  aspect-ratio: 1;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
